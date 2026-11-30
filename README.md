@@ -87,22 +87,22 @@ I build Linux tools for setup, updates, backups and recovery, with changes plann
 ### 🌱 Recently updated
 
 <!-- UPDATED:START -->
+- [**dotfiles**](https://github.com/Commanderx-code/dotfiles): My Garuda Linux and KDE Plasma workstation, managed with Nix Home Manager: Fish, Starship, Fastfetch and Neovim from one source, one theme everywhere, and Restic backups.
+- [**Myfish**](https://github.com/Commanderx-code/Myfish): A customizable terminal setup for Linux and macOS. Fish, Bash or Zsh, with Starship, Nerd Fonts and optional Home Manager.
 - [**helix-site**](https://github.com/Commanderx-code/helix-site): The Helix website: helixtech.app
 - [**helix-docs**](https://github.com/Commanderx-code/helix-docs): Documentation for the Helix tools: docs.helixtech.app
 - [**KyberFox**](https://github.com/Commanderx-code/KyberFox)
-- [**dotfiles**](https://github.com/Commanderx-code/dotfiles): My Garuda Linux and KDE Plasma workstation, managed with Nix Home Manager: Fish, Starship, Fastfetch and Neovim from one source, one theme everywhere, and Restic backups.
-- [**Myfish**](https://github.com/Commanderx-code/Myfish): A customizable terminal setup for Linux and macOS. Fish, Bash or Zsh, with Starship, Nerd Fonts and optional Home Manager.
 <!-- UPDATED:END -->
 
 ### 🔨 Recent pull requests
 
 <!-- PULLS:START -->
+- [Add public HelixPack downloads page](https://github.com/Commanderx-code/helix-site/pull/18) in [Commanderx-code/helix-site](https://github.com/Commanderx-code/helix-site) · merged
 - [Drop a local home path from the UI notes](https://github.com/Commanderx-code/KyberFox/pull/66) in [Commanderx-code/KyberFox](https://github.com/Commanderx-code/KyberFox) · merged
 - [Redact the old VPS address from planning docs](https://github.com/Commanderx-code/helix-docs/pull/18) in [Commanderx-code/helix-docs](https://github.com/Commanderx-code/helix-docs) · open
 - [Show Python in the prompt only for real projects](https://github.com/Commanderx-code/dotfiles/pull/12) in [Commanderx-code/dotfiles](https://github.com/Commanderx-code/dotfiles) · merged
 - [Move GitHub Actions to their Node 24 releases](https://github.com/Commanderx-code/touchdown-cli/pull/6) in [Commanderx-code/touchdown-cli](https://github.com/Commanderx-code/touchdown-cli) · merged
 - [Move GitHub Actions to their Node 24 releases](https://github.com/Commanderx-code/Helix-toolbox/pull/159) in [Commanderx-code/Helix-toolbox](https://github.com/Commanderx-code/Helix-toolbox) · merged
-- [Move GitHub Actions to their Node 24 releases](https://github.com/Commanderx-code/Commanderx-code/pull/1) in [Commanderx-code/Commanderx-code](https://github.com/Commanderx-code/Commanderx-code) · merged
 <!-- PULLS:END -->
 
 ### ⭐ Recent stars
