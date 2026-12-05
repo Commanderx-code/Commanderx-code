@@ -87,22 +87,22 @@ I build Linux tools for setup, updates, backups and recovery, with changes plann
 ### 🌱 Recently updated
 
 <!-- UPDATED:START -->
+- [**KyberFox**](https://github.com/Commanderx-code/KyberFox)
+- [**helix-site**](https://github.com/Commanderx-code/helix-site): The Helix website: helixtech.app
+- [**helix-docs**](https://github.com/Commanderx-code/helix-docs): Documentation for the Helix tools: docs.helixtech.app
 - [**Helix-toolbox**](https://github.com/Commanderx-code/Helix-toolbox): Set up and look after a Linux machine from a terminal menu: installs, dotfiles, updates, backups and health checks, every change planned, confirmed and verified. Arch, Debian, Ubuntu, Fedora, openSUSE.
 - [**dotfiles**](https://github.com/Commanderx-code/dotfiles): My Garuda Linux and KDE Plasma workstation, managed with Nix Home Manager: Fish, Starship, Fastfetch and Neovim from one source, one theme everywhere, and Restic backups.
-- [**helix-docs**](https://github.com/Commanderx-code/helix-docs): Documentation for the Helix tools: docs.helixtech.app
-- [**helix-site**](https://github.com/Commanderx-code/helix-site): The Helix website: helixtech.app
-- [**KyberFox**](https://github.com/Commanderx-code/KyberFox)
 <!-- UPDATED:END -->
 
 ### 🔨 Recent pull requests
 
 <!-- PULLS:START -->
+- [Update to Firefox 161.0.1, LibreWolf 161.0.1-1 and uBlock Origin 1.77.4](https://github.com/Commanderx-code/KyberFox/pull/69) in [Commanderx-code/KyberFox](https://github.com/Commanderx-code/KyberFox) · merged
 - [Fix --forget-sign-in edge cases in the Linux installers](https://github.com/Commanderx-code/helix-boot/pull/14) in [Commanderx-code/helix-boot](https://github.com/Commanderx-code/helix-boot) · merged
 - [Show the friends pack and link the 0.8.1 installers](https://github.com/Commanderx-code/helix-site/pull/23) in [Commanderx-code/helix-site](https://github.com/Commanderx-code/helix-site) · merged
 - [Friends pack card on the Files page](https://github.com/Commanderx-code/helix-site/pull/22) in [Commanderx-code/helix-site](https://github.com/Commanderx-code/helix-site) · merged
 - [Friends pack: a private pack behind a sign-in](https://github.com/Commanderx-code/helix-boot/pull/13) in [Commanderx-code/helix-boot](https://github.com/Commanderx-code/helix-boot) · merged
 - [Public pack updater, one-step installers, and no Mac build](https://github.com/Commanderx-code/helix-boot/pull/12) in [Commanderx-code/helix-boot](https://github.com/Commanderx-code/helix-boot) · merged
-- [Make both HelixPack install paths explicit](https://github.com/Commanderx-code/helix-site/pull/21) in [Commanderx-code/helix-site](https://github.com/Commanderx-code/helix-site) · merged
 <!-- PULLS:END -->
 
 ### ⭐ Recent stars
