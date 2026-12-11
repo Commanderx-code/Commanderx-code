@@ -87,8 +87,8 @@ I build Linux tools for setup, updates, backups and recovery, with changes plann
 ### 🌱 Recently updated
 
 <!-- UPDATED:START -->
-- [**helix-docs**](https://github.com/Commanderx-code/helix-docs): Documentation for the Helix tools: docs.helixtech.app
 - [**helix-site**](https://github.com/Commanderx-code/helix-site): The Helix website: helixtech.app
+- [**helix-docs**](https://github.com/Commanderx-code/helix-docs): Documentation for the Helix tools: docs.helixtech.app
 - [**KyberFox**](https://github.com/Commanderx-code/KyberFox)
 - [**dotfiles**](https://github.com/Commanderx-code/dotfiles): My Garuda Linux and KDE Plasma workstation, managed with Nix Home Manager: Fish, Starship, Fastfetch and Neovim from one source, one theme everywhere, and Restic backups.
 - [**Myfish**](https://github.com/Commanderx-code/Myfish): A customizable terminal setup for Linux and macOS. Fish, Bash or Zsh, with Starship, Nerd Fonts and optional Home Manager.
@@ -108,11 +108,11 @@ I build Linux tools for setup, updates, backups and recovery, with changes plann
 ### ⭐ Recent stars
 
 <!-- STARS:START -->
+- [vercel-labs/tui](https://github.com/vercel-labs/tui): Fast terminal apps in TypeScript, compiled to native
+- [cesarferreira/ram](https://github.com/cesarferreira/ram): See which app is eating your memory, as it happens. An animated terminal dashboard built with tui.
 - [CachyOS/cachyos-recovery](https://github.com/CachyOS/cachyos-recovery): CachyOS Recovery image
 - [brave/adblock-rust](https://github.com/brave/adblock-rust): Brave's Rust-based adblock engine
 - [benjitaylor/skills](https://github.com/benjitaylor/skills): Skills for AI coding agents.
-- [traefik/traefik](https://github.com/traefik/traefik): The Cloud Native Application Proxy
-- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot): Open-source Grok Bot alternative with a virtual machine that bots can use
 <!-- STARS:END -->
 
 <sub>The lists and stats above refresh every day.</sub>
