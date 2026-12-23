@@ -87,22 +87,22 @@ I build Linux tools for setup, updates, backups and recovery, with changes plann
 ### 🌱 Recently updated
 
 <!-- UPDATED:START -->
+- [**Helix-toolbox**](https://github.com/Commanderx-code/Helix-toolbox): Set up and look after a Linux machine from a terminal menu: installs, dotfiles, updates, backups and health checks, every change planned, confirmed and verified. Arch, Debian, Ubuntu, Fedora, openSUSE.
+- [**dotfiles**](https://github.com/Commanderx-code/dotfiles): My Garuda Linux and KDE Plasma workstation, managed with Nix Home Manager: Fish, Starship, Fastfetch and Neovim from one source, one theme everywhere, and Restic backups.
 - [**helix-site**](https://github.com/Commanderx-code/helix-site): The Helix website: helixtech.app
 - [**KyberFox**](https://github.com/Commanderx-code/KyberFox)
-- [**dotfiles**](https://github.com/Commanderx-code/dotfiles): My Garuda Linux and KDE Plasma workstation, managed with Nix Home Manager: Fish, Starship, Fastfetch and Neovim from one source, one theme everywhere, and Restic backups.
 - [**Myfish**](https://github.com/Commanderx-code/Myfish): A customizable terminal setup for Linux and macOS. Fish, Bash or Zsh, with Starship, Nerd Fonts and optional Home Manager.
-- [**helix-boot**](https://github.com/Commanderx-code/helix-boot): Helix Boot: a multiboot rescue USB that builds itself from upstream. Verified downloads, a Ventoy menu, the Lazarus PE Windows desktop, PortableApps.com with custom themes, and offline packs.
 <!-- UPDATED:END -->
 
 ### 🔨 Recent pull requests
 
 <!-- PULLS:START -->
+- [Update Neovim plugin lock](https://github.com/Commanderx-code/dotfiles/pull/20) in [Commanderx-code/dotfiles](https://github.com/Commanderx-code/dotfiles) · merged
 - [Pin css-what to 8.1, update semver and skip private files in the link check](https://github.com/Commanderx-code/helix-site/pull/29) in [Commanderx-code/helix-site](https://github.com/Commanderx-code/helix-site) · merged
 - [Update to Firefox 161.0.1, LibreWolf 161.0.1-1 and uBlock Origin 1.77.4](https://github.com/Commanderx-code/KyberFox/pull/69) in [Commanderx-code/KyberFox](https://github.com/Commanderx-code/KyberFox) · merged
 - [Fix --forget-sign-in edge cases in the Linux installers](https://github.com/Commanderx-code/helix-boot/pull/14) in [Commanderx-code/helix-boot](https://github.com/Commanderx-code/helix-boot) · merged
 - [Show the friends pack and link the 0.8.1 installers](https://github.com/Commanderx-code/helix-site/pull/23) in [Commanderx-code/helix-site](https://github.com/Commanderx-code/helix-site) · merged
 - [Friends pack card on the Files page](https://github.com/Commanderx-code/helix-site/pull/22) in [Commanderx-code/helix-site](https://github.com/Commanderx-code/helix-site) · merged
-- [Friends pack: a private pack behind a sign-in](https://github.com/Commanderx-code/helix-boot/pull/13) in [Commanderx-code/helix-boot](https://github.com/Commanderx-code/helix-boot) · merged
 <!-- PULLS:END -->
 
 ### ⭐ Recent stars
