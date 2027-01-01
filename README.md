@@ -87,22 +87,22 @@ I build Linux tools for setup, updates, backups and recovery, with changes plann
 ### 🌱 Recently updated
 
 <!-- UPDATED:START -->
-- [**KyberFox**](https://github.com/Commanderx-code/KyberFox)
-- [**Helix-toolbox**](https://github.com/Commanderx-code/Helix-toolbox): Set up and look after a Linux machine from a terminal menu: installs, dotfiles, updates, backups and health checks, every change planned, confirmed and verified. Arch, Debian, Ubuntu, Fedora, openSUSE.
-- [**helix-boot**](https://github.com/Commanderx-code/helix-boot): Helix Boot: a multiboot rescue USB that builds itself from upstream. Verified downloads, a Ventoy menu, the Lazarus PE Windows desktop, PortableApps.com with custom themes, and offline packs.
 - [**helix-site**](https://github.com/Commanderx-code/helix-site): The Helix website: helixtech.app
+- [**helix-boot**](https://github.com/Commanderx-code/helix-boot): Helix Boot: a multiboot rescue USB that builds itself from upstream. Verified downloads, a Ventoy menu, the Lazarus PE Windows desktop, PortableApps.com with custom themes, and offline packs.
+- [**KyberFox**](https://github.com/Commanderx-code/KyberFox)
 - [**helix-docs**](https://github.com/Commanderx-code/helix-docs): Documentation for the Helix tools: docs.helixtech.app
+- [**Helix-toolbox**](https://github.com/Commanderx-code/Helix-toolbox): Set up and look after a Linux machine from a terminal menu: installs, dotfiles, updates, backups and health checks, every change planned, confirmed and verified. Arch, Debian, Ubuntu, Fedora, openSUSE.
 <!-- UPDATED:END -->
 
 ### 🔨 Recent pull requests
 
 <!-- PULLS:START -->
-- [Build Lazarus PE from Windows 11 26H2](https://github.com/Commanderx-code/helix-boot/pull/22) in [Commanderx-code/helix-boot](https://github.com/Commanderx-code/helix-boot) · merged
-- [Fix clippy 1.101 findings and update flagged crates](https://github.com/Commanderx-code/Helix-toolbox/pull/160) in [Commanderx-code/Helix-toolbox](https://github.com/Commanderx-code/Helix-toolbox) · merged
-- [Test the shield with each new uBlock Origin release](https://github.com/Commanderx-code/KyberFox/pull/75) in [Commanderx-code/KyberFox](https://github.com/Commanderx-code/KyberFox) · merged
-- [Checks: assemble the source tree on every pull request](https://github.com/Commanderx-code/KyberFox/pull/74) in [Commanderx-code/KyberFox](https://github.com/Commanderx-code/KyberFox) · merged
-- [List the 0.8.2 public pack and installers](https://github.com/Commanderx-code/helix-site/pull/33) in [Commanderx-code/helix-site](https://github.com/Commanderx-code/helix-site) · merged
-- [Update to Firefox 162.0.2, LibreWolf 162.0.1-1 and uBlock Origin 1.78.2](https://github.com/Commanderx-code/KyberFox/pull/73) in [Commanderx-code/KyberFox](https://github.com/Commanderx-code/KyberFox) · merged
+- [Make the Files page simpler](https://github.com/Commanderx-code/helix-site/pull/37) in [Commanderx-code/helix-site](https://github.com/Commanderx-code/helix-site) · merged
+- [Take the friends pack download out of the guides](https://github.com/Commanderx-code/helix-boot/pull/33) in [Commanderx-code/helix-boot](https://github.com/Commanderx-code/helix-boot) · merged
+- [List the 0.9.2 public pack and take down the friends pack](https://github.com/Commanderx-code/helix-site/pull/36) in [Commanderx-code/helix-site](https://github.com/Commanderx-code/helix-site) · merged
+- [Say in the boot menu which tools need Secure Boot off](https://github.com/Commanderx-code/helix-boot/pull/32) in [Commanderx-code/helix-boot](https://github.com/Commanderx-code/helix-boot) · merged
+- [Lazarus PE with Secure Boot on, and Secure Boot docs](https://github.com/Commanderx-code/helix-boot/pull/31) in [Commanderx-code/helix-boot](https://github.com/Commanderx-code/helix-boot) · merged
+- [Private pack: download only what changed](https://github.com/Commanderx-code/helix-boot/pull/30) in [Commanderx-code/helix-boot](https://github.com/Commanderx-code/helix-boot) · merged
 <!-- PULLS:END -->
 
 ### ⭐ Recent stars
